@@ -1,10 +1,10 @@
 # JU React Complete Resources #
 
-### What's this repository for? ###
+## What's this repository for? ##
 
 This repository provides access to all my "React" code snapshots. When working with React, these can be used as a "React Refresher" or just to learn React.
 
-### Technical details and prerequisite ###
+## Technical details and prerequisite ##
 
 - Author: AFM Jamal Uddin
 - Contributor: None
@@ -15,11 +15,11 @@ This repository provides access to all my "React" code snapshots. When working w
 - License: GPL-2.0-or-later
 - [License URI](https://www.gnu.org/licenses/gpl-2.0.html)
 
-### Repository Content ###
+## Repository Content ##
 
 Code Snapshots: All code snapshots can be found in the Code folder.
 
-### For Developers - How To Use Code Snapshots ###
+## For Developers - How To Use Code Snapshots ##
 
 You are free to play with the code snapshots and develop further. Attribution is not mandatory but appreciated :)
 
@@ -48,33 +48,33 @@ If you want to run these on your local machine:
 
 		- `$ npm run lint:js` - Lints JavaScript files.
 
-### Screenshots ###
+## Screenshots ##
 * details coming...
 
-### Docs and support  ###
+## Docs and support  ##
 
 These snapshots are simple to use and don't require special docs than this README. However, if you don't find the answers, you can reach out to this [email](mailto:jamal08.bd@gmail.com).
 
-### Privacy notices ###
+## Privacy notices ##
 
 * details coming...
 
-### Translations ###
+## Translations ##
  
 * details coming...
 
-### Contribution guidelines ###
+## Contribution guidelines ##
 
 * details coming...
 
-### Who do I talk to? ###
+## Who do I talk to? ##
 
 * Repo owner, admin
 	- You can contact the Author [Jamal Uddin](mailto:jamal08.bd@gmail.com).
 * Other community or team contact
 	- none
 
-### Changelog ###
+## Changelog ##
  
 *= 0.1.0 =*
 	
